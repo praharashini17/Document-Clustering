@@ -1,0 +1,18 @@
+{
+    "sourceFile": "requirements.txt",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1776793434369,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1776793434369,
+            "name": "Commit-0",
+            "content": "streamlit==1.40.0\r\npandas==2.2.0\r\nnumpy==1.26.4\r\nmatplotlib==3.8.4\r\nseaborn==0.13.2\r\nscikit-learn==1.5.0\r\nscipy==1.13.0\r\nplotly==5.24.0\r\nnltk==3.8.1\r\n"
+        }
+    ]
+}

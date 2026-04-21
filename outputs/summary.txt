@@ -1,0 +1,27 @@
+DOCUMENT CLUSTERING – SUMMARY REPORT
+============================================================
+
+CONFIGURATION
+------------------------------------------------------------
+Total sampled documents     : 800
+Number of clusters          : 6
+TF-IDF max features         : 3000
+TF-IDF min_df               : 5
+TF-IDF n-gram range         : (1, 2)
+Dimensionality reduction    : TruncatedSVD (3000 → 200 components)
+Clustering linkage method   : average
+Clustering distance metric  : cosine
+
+RESULTS
+------------------------------------------------------------
+Silhouette Score (cosine)   : 0.0604
+Score interpretation        : MODERATE - Acceptable separation
+
+CLUSTER DISTRIBUTION
+------------------------------------------------------------
+  Cluster 0: 183 documents (22.9%)
+  Cluster 1: 155 documents (19.4%)
+  Cluster 2: 213 documents (26.6%)
+  Cluster 3: 208 documents (26.0%)
+  Cluster 4:  39 documents (4.9%)
+  Cluster 5:   2 documents (0.2%)
